@@ -8,8 +8,6 @@ By adjusting the suggested `Gemfile.lock` diff so that changes to indirect depen
 
 ## Usage
 
-Here is an example of how to use this action in a GitHub Actions workflow:
-
 ```yaml
 # .github/workflows/dependabot-bundler-conservative.yml
 name: dependabot-bundler-conservative
@@ -33,10 +31,7 @@ Also, please configure the secrets so that GitHub Actions workflows triggered by
 
 ## Inputs
 
-### `github-token`
-
-The access token used by this custom action requires the following permissions:
-
-- `actions:write`
-- `contents:write`
-- `pull-requests:read`
+- `github-token`: The access token used by this custom action requires the following permissions:
+  - `actions:write`
+  - `contents:write`
+  - `pull-requests:read`
