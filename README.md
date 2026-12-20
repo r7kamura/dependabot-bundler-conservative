@@ -31,7 +31,9 @@ Also, please configure the secrets so that GitHub Actions workflows triggered by
 
 ## Inputs
 
-- `github-token`: The access token used by this custom action requires the following permissions:
-  - `actions:write`
-  - `contents:write`
-  - `pull-requests:read`
+- `github-token`
+  - The access token used by this custom action requires the following permissions:
+    - `actions:write`
+    - `contents:write`
+    - `pull-requests:read`
+  - Required
